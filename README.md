@@ -1,51 +1,45 @@
-<div align="center">
-
 # Rogério Izidoro Carvalho
 
-### Technology Leader · Digital Transformation · AI & Data
+**Gerente de Tecnologia · Dados, automação e IA aplicada**
 
-**15+ anos conectando tecnologia, pessoas e negócios.**
+Trabalho com TI há mais de 15 anos e continuo colocando a mão no código. Entendo o problema do negócio, desenho a solução e participo da implementação, de sistemas corporativos e integrações a painéis de dados e automações com IA.
 
-![Leadership](https://img.shields.io/badge/Technology-Leadership-6D28D9?style=flat-square)
-![AI](https://img.shields.io/badge/Applied-AI-6D28D9?style=flat-square)
-![Data](https://img.shields.io/badge/Data_%26_Analytics-6D28D9?style=flat-square)
-![Automation](https://img.shields.io/badge/Process-Automation-6D28D9?style=flat-square)
+[LinkedIn](https://www.linkedin.com/in/rogerio-carvalho-15588b29/)
 
-</div>
+## Projetos
 
----
+### [Gahlocha Radar](https://github.com/Gahlocha/gahlocha-radar) · [ver no ar](https://gahlocha.github.io/gahlocha-radar/)
 
-## Sobre mim
+Monitoramento de preços multiusuário de acessórios de airsoft e paintball, com histórico por produto e atualização diária.
 
-Sou gerente de tecnologia com uma trajetória de mais de 15 anos em TI, dados, automação e inovação. Meu perfil combina liderança estratégica com atuação hands-on: da compreensão do problema de negócio à arquitetura e implementação de soluções.
+- Três níveis de permissão, senhas com PBKDF2 e sessões revogáveis
+- 40 testes automatizados de backend e frontend, além de teste de ponta a ponta com Playwright
+- Roda sem custo de infraestrutura, com GitHub Pages, Apps Script e Google Sheets
 
-Trabalho na construção e evolução de sistemas corporativos, produtos digitais, integrações, inteligência artificial e ambientes analíticos para apoiar a eficiência operacional e decisões orientadas por dados.
+`JavaScript` `Google Apps Script` `Google Sheets` `Playwright`
 
-## Projetos em destaque
+### [Day Pharma Dev Challenge](https://github.com/Gahlocha/day-pharma-dev-challenge) · [ver no ar](https://gahlocha.github.io/day-pharma-dev-challenge/)
 
-| Projeto | O que entrega |
-| --- | --- |
-| [Day Pharma Dev Challenge](https://github.com/Gahlocha/day-pharma-dev-challenge) | Plataforma para avaliação técnica de desenvolvedores, com gestão de tentativas e relatórios integrados ao Google Workspace. |
-| [Gahlocha Radar](https://github.com/Gahlocha/gahlocha-radar) | Plataforma multiusuário de monitoramento de preços, com arquitetura frontend/backend, APIs, histórico, autenticação, automação e testes. |
-| **Capsulinho** | IA aplicada ao sistema de vendas farmacêuticas, com interpretação de informações, automação de orçamentos e aprendizado contínuo com revisão pelos usuários. Projeto corporativo. |
+Plataforma de triagem técnica de desenvolvedores, da prova cronometrada à entrega do desafio prático.
+
+- Uma tentativa por e-mail, controlada no servidor
+- Relatório individual em PDF, gerado automaticamente
+- Perguntas oficiais e gabarito fora do código público
+
+`JavaScript` `Google Apps Script` `Google Drive` `GitHub Actions`
+
+> O site é o do processo seletivo real. Para conhecer, use o botão **Ver demonstração do projeto**.
+
+### Capsulinho · projeto corporativo, código fechado
+
+IA aplicada ao sistema de vendas farmacêuticas. Interpreta informações, automatiza orçamentos e melhora com a revisão dos usuários.
 
 ## Competências
 
-- **Liderança e negócio:** Gestão de TI, transformação digital, inovação e desenvolvimento de soluções.
-- **Engenharia de software:** JavaScript, Node.js, HTML, CSS, Google Apps Script, integrações de APIs e testes automatizados.
-- **Dados:** Business Intelligence, Power BI, ETL, análise de indicadores e consolidação de dados.
-- **Infraestrutura:** Servidores, redes corporativas, segurança da informação e continuidade operacional.
-- **IA e automação:** Inteligência artificial aplicada a processos e integração de fluxos digitais.
-
-## Tecnologias
-
-![JavaScript](https://img.shields.io/badge/JavaScript-211A30?style=flat-square&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-211A30?style=flat-square&logo=nodedotjs&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-211A30?style=flat-square&logo=google&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-211A30?style=flat-square&logo=powerbi&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-211A30?style=flat-square&logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-211A30?style=flat-square&logo=playwright&logoColor=white)
-
----
-
-**Tecnologia com propósito: transformar desafios complexos em soluções que geram valor.**
+| Área | Experiência |
+| --- | --- |
+| **Gestão** | Gestão de TI, transformação digital e inovação |
+| **Desenvolvimento** | JavaScript, Node.js, HTML, CSS, Google Apps Script, APIs e testes automatizados |
+| **Dados** | Power BI, ETL, indicadores e consolidação de dados |
+| **Infraestrutura** | Servidores, redes, segurança da informação e continuidade operacional |
+| **IA e automação** | IA aplicada a processos e integração de fluxos digitais |
