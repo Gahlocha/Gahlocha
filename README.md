@@ -14,6 +14,7 @@ Sistemas internos da Day Pharma, com código fechado.
 
 Plataforma de vendas integrada ao WhatsApp. O vendedor atende, monta o orçamento a partir da receita e acompanha a venda no mesmo lugar.
 
+- **Montagem do orçamento: de cerca de 20 minutos para 10 a 15 segundos**, antes da conferência do vendedor (estimativa interna)
 - O Capsulinho, assistente de IA, lê receitas em PDF, foto ou Word e monta o orçamento
 - Aprende com as correções dos vendedores, que conferem antes do envio
 - Leitura e OCR rodam no servidor da empresa, com IA externa opcional
